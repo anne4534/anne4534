@@ -1,16 +1,18 @@
-## Hi there 👋
+# Anne Karoline Pacheco
 
-<!--
-**anne4534/anne4534** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudo Engenharia da Computação na Afya, em Montes Claros (MG). Gosto de projetos que conectam hardware e software: ler um sensor, transmitir o dado e fazer essa informação servir pra alguma coisa na prática.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Waste & Stock | ESP32, Bluetooth Low Energy, Flutter e Supabase**  
+  Em um projeto em equipe, integrei uma balança com ESP32 a um app para registrar pesagens e acompanhar o desperdício na padaria. O código do projeto não é público.
+- **Incubadora simulada | ESP32, MQTT e Python**  
+  Protótipo que controla temperatura e umidade no Wokwi e troca dados e comandos com um painel em Python. O controle local continua funcionando mesmo se a conexão cair.
+- **[MS Estúdio Acadêmico](https://github.com/anne4534/ms-estudio) | PHP, MySQL e MVC**  
+  Sistema web com solicitação de orçamento, envio de documentos, acompanhamento de pedidos e perfis de acesso.
+- **[VetCare](https://github.com/anne4534/projeto-final) | MySQL e modelagem relacional**  
+  Banco de dados para organizar consultas, prontuários, exames e prescrições de uma clínica veterinária.
+
+## O que estou buscando
+
+Estágio em IoT, sistemas embarcados, automação ou integração de sistemas.
